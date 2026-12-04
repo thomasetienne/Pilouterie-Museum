@@ -1,0 +1,9 @@
+.git
+.gitignore
+.dockerignore
+.codex-*
+**/__pycache__
+**/*.py[cod]
+server/.mcp-token
+tests
+*.md

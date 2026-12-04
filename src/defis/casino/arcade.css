@@ -1,0 +1,114 @@
+.defis-dialog[data-defi="casino-arcade"] {
+  --machine-ink: #122a24;
+  --machine-paper: #fff1ce;
+  position: fixed;
+  inset: auto 0 max(18px, env(safe-area-inset-bottom));
+  width: min(940px, calc(100vw - 24px));
+  max-height: 42dvh;
+  margin: 0 auto;
+  padding: 0;
+  overflow: auto;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--machine-paper);
+  font: 14px/1.2 "Trebuchet MS", sans-serif;
+  overscroll-behavior: contain;
+}
+body:has(.defis-dialog[data-defi="casino-arcade"][open]) .defis-jetons { visibility: hidden; }
+
+.defis-dialog[data-defi="casino-arcade"]::backdrop {
+  background: linear-gradient(transparent 62%, #0a1e197a);
+}
+[data-defi="casino-arcade"] .defis-entete,
+.casino-arcade-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+[data-defi="casino-arcade"] .defis-entete {
+  inset: 0 auto auto 0;
+  padding: 0;
+}
+[data-defi="casino-arcade"] .defis-contenu {
+  padding: 5px;
+  overflow: visible;
+}
+.casino-arcade,
+.casino-arcade-choix {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+.casino-arcade-choix {
+  gap: 5px;
+}
+.casino-arcade-info {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 3px 12px;
+  width: 100%;
+  margin: 0 0 3px;
+  text-align: center;
+  text-shadow: 0 1px 5px #06120d, 0 2px 6px #06120d;
+}
+.casino-arcade-info span { color: var(--borne-accent); font-weight: 800; }
+[data-defi="casino-arcade"] .casino-touche {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  min-height: 40px;
+  padding: 4px 8px 4px 5px;
+  color: var(--machine-paper);
+  background: #122b25ed;
+  border: 1px solid #b39460;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px #071c15a9;
+  white-space: nowrap;
+}
+[data-defi="casino-arcade"] .casino-touche kbd {
+  display: inline-grid;
+  place-items: center;
+  min-width: 24px;
+  min-height: 25px;
+  padding: 0 4px;
+  color: var(--machine-ink);
+  background: var(--machine-paper);
+  border-radius: 3px;
+  border-bottom: 2px solid #bda881;
+  font: 700 11px/1 "Trebuchet MS", sans-serif;
+}
+[data-defi="casino-arcade"] .casino-touche[aria-pressed="true"] {
+  border-color: var(--borne-accent);
+  color: var(--borne-accent);
+}
+[data-defi="casino-arcade"] .casino-touche[aria-pressed="true"] kbd {
+  background: var(--borne-accent);
+}
+[data-defi="casino-arcade"] .casino-touche:focus-visible {
+  outline: 2px solid var(--machine-paper);
+  outline-offset: 2px;
+}
+[data-defi="casino-arcade"] .casino-touche:active { transform: translateY(1px); }
+[data-defi="casino-arcade"] .casino-touche[aria-disabled="true"] { opacity: 0.57; cursor: default; }
+[data-defi="casino-arcade"] .casino-arcade-lancer {
+  color: var(--machine-ink);
+  border-color: var(--borne-accent);
+  background: var(--borne-accent);
+  font-weight: 800;
+}
+@media (max-width: 520px) {
+  .defis-dialog[data-defi="casino-arcade"] {
+    inset-block-end: max(10px, env(safe-area-inset-bottom));
+  }
+  .casino-arcade { gap: 5px; }
+  .casino-arcade-info { display: grid; }
+  [data-defi="casino-arcade"] .casino-touche { min-height: 44px; }
+}

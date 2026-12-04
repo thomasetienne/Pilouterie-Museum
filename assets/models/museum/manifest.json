@@ -1,0 +1,1538 @@
+{
+  "schema_version": 1,
+  "format": "GLB 2.0",
+  "path_base": "Racine du dépôt",
+  "models": [
+    {
+      "id": "nintendo-wii",
+      "name": "Nintendo Wii",
+      "reference_year": 2006,
+      "description": "Console et télécommande",
+      "path": "assets/models/museum/nintendo-wii.glb",
+      "status": "original_low_poly",
+      "url": null,
+      "download_url": null,
+      "author": "Création originale pour ce pack (Codex)",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "bytes": 14620,
+      "sha256": "92aa314866a7169d926321497c5278bb213230e7f06afba09915136e68ac0ddd",
+      "triangles": 372,
+      "embedded_images": [],
+      "extensions_used": [],
+      "extensions_required": [],
+      "validation": {
+        "errors": 0,
+        "warnings": 0,
+        "warning_codes": []
+      },
+      "alternative": {
+        "site": "Sketchfab",
+        "url": "https://sketchfab.com/3d-models/nintendo-wii-7214f7b100874ef3aad664feb0d5c4e4",
+        "author": "MacDrawz",
+        "license": "CC BY",
+        "status": "compte_sketchfab_requis",
+        "note": null
+      },
+      "cartel": "La Wii popularise les commandes par le mouvement avec sa télécommande. Le geste du joueur devient une partie centrale du jeu."
+    },
+    {
+      "id": "iphone-2007",
+      "name": "iPhone 2007",
+      "reference_year": 2007,
+      "description": "Premier iPhone, écran stylisé",
+      "path": "assets/models/museum/iphone-2007.glb",
+      "status": "original_low_poly",
+      "url": null,
+      "download_url": null,
+      "author": "Création originale pour ce pack (Codex)",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "bytes": 16592,
+      "sha256": "42994d9310d326099f9c693d5229cfd6e95dafb4871dc0ab2cd78fd1f00183fd",
+      "triangles": 396,
+      "embedded_images": [],
+      "extensions_used": [],
+      "extensions_required": [],
+      "validation": {
+        "errors": 0,
+        "warnings": 0,
+        "warning_codes": []
+      },
+      "cartel": "Le premier iPhone réunit un téléphone, un lecteur multimédia et un navigateur dans un appareil tactile. Son écran multipoint permet de faire défiler et de zoomer directement avec les doigts."
+    },
+    {
+      "id": "kindle",
+      "name": "Kindle",
+      "reference_year": 2007,
+      "description": "Première génération, écran et clavier",
+      "path": "assets/models/museum/kindle.glb",
+      "status": "original_low_poly",
+      "url": null,
+      "download_url": null,
+      "author": "Création originale pour ce pack (Codex)",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "bytes": 19580,
+      "sha256": "51e78b0abb54fd9b53761f0854167f7399ae68c726b64499675f26368787dd43",
+      "triangles": 516,
+      "embedded_images": [],
+      "extensions_used": [],
+      "extensions_required": [],
+      "validation": {
+        "errors": 0,
+        "warnings": 0,
+        "warning_codes": []
+      },
+      "cartel": "Le premier Kindle utilise un écran à encre électronique. Il permet de télécharger des livres sans passer par un ordinateur."
+    },
+    {
+      "id": "tesla-roadster-2008",
+      "name": "Tesla Roadster",
+      "reference_year": 2008,
+      "description": "Silhouette du premier Roadster",
+      "path": "assets/models/museum/tesla-roadster-2008.glb",
+      "status": "original_low_poly",
+      "url": null,
+      "download_url": null,
+      "author": "Création originale pour ce pack (Codex)",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "bytes": 94584,
+      "sha256": "b029bd3c099f2b3f86e89672e840d87d41343b06ef0699cf8524bbb2b0ff871c",
+      "triangles": 3380,
+      "embedded_images": [],
+      "extensions_used": [],
+      "extensions_required": [],
+      "validation": {
+        "errors": 0,
+        "warnings": 0,
+        "warning_codes": []
+      },
+      "alternative": {
+        "site": "Sketchfab",
+        "url": "https://sketchfab.com/3d-models/2008-tesla-roadster-317dabbe5e824948a92091f7bd39c2de",
+        "author": "the 86 guy",
+        "license": "CC BY",
+        "status": "compte_sketchfab_requis",
+        "note": null
+      },
+      "cartel": "Le premier Roadster de Tesla est une sportive entièrement électrique. Ses batteries lithium-ion montrent qu’une voiture électrique peut aussi privilégier les performances."
+    },
+    {
+      "id": "android-mascotte",
+      "name": "Mascotte Android",
+      "reference_year": 2008,
+      "description": "Repère de lancement d’Android",
+      "path": "assets/models/museum/android-mascotte.glb",
+      "status": "original_low_poly",
+      "url": null,
+      "download_url": null,
+      "author": "Création originale pour ce pack (Codex)",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "bytes": 44804,
+      "sha256": "32aefa9611e729832d3167bfcdb1f5f574479ddf6e6210e4a96fe474e46b4e2c",
+      "triangles": 1616,
+      "embedded_images": [],
+      "extensions_used": [],
+      "extensions_required": [],
+      "validation": {
+        "errors": 0,
+        "warnings": 0,
+        "warning_codes": []
+      },
+      "alternative": {
+        "site": "Poly Pizza",
+        "url": "https://poly.pizza/m/AcvyAnBBrQ",
+        "author": "Armory_3D",
+        "license": "CC0-1.0",
+        "status": "verification_web_du_telechargement_non_effectuee",
+        "note": null
+      },
+      "cartel": "Le petit robot vert accompagne le lancement d’Android. La silhouette représente le système d’exploitation mobile sur des appareils de nombreuses marques."
+    },
+    {
+      "id": "bitcoin",
+      "name": "Bitcoin",
+      "reference_year": 2009,
+      "description": "Pièce symbolique, année du lancement du réseau",
+      "path": "assets/models/museum/bitcoin.glb",
+      "status": "original_low_poly",
+      "url": null,
+      "download_url": null,
+      "author": "Création originale pour ce pack (Codex)",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "bytes": 42732,
+      "sha256": "618c09adda65bc7043e8a2af53190b231ca74632720ee579d9ac12a8083202cc",
+      "triangles": 1484,
+      "embedded_images": [],
+      "extensions_used": [],
+      "extensions_required": [],
+      "validation": {
+        "errors": 0,
+        "warnings": 0,
+        "warning_codes": []
+      },
+      "alternative": {
+        "site": "Poly Pizza",
+        "url": "https://poly.pizza/m/0Zdd-IEkVIc",
+        "author": "serenay tosun",
+        "license": "CC-BY-3.0",
+        "status": "verification_web_du_telechargement_non_effectuee",
+        "note": null
+      },
+      "cartel": "Bitcoin introduit un registre de transactions partagé entre les participants du réseau. La pièce exposée symbolise une monnaie qui circule sous forme numérique."
+    },
+    {
+      "id": "makerbot",
+      "name": "MakerBot",
+      "reference_year": 2009,
+      "description": "Imprimante 3D à cadre ouvert, évocation de MakerBot",
+      "path": "assets/models/museum/makerbot.glb",
+      "status": "original_low_poly",
+      "url": null,
+      "download_url": null,
+      "author": "Création originale pour ce pack (Codex)",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "bytes": 18272,
+      "sha256": "85d7cde7dd240e14c3db085a2c7048a14c28117c3a078fccaf8c659f00b75b8f",
+      "triangles": 448,
+      "embedded_images": [],
+      "extensions_used": [],
+      "extensions_required": [],
+      "validation": {
+        "errors": 0,
+        "warnings": 0,
+        "warning_codes": []
+      },
+      "cartel": "Les premières MakerBot rendent l’impression 3D de bureau plus accessible. Elles fabriquent des objets en déposant du plastique couche par couche."
+    },
+    {
+      "id": "kinect",
+      "name": "Kinect",
+      "reference_year": 2010,
+      "description": "Barre de capteurs de première génération",
+      "path": "assets/models/museum/kinect.glb",
+      "status": "original_low_poly",
+      "url": null,
+      "download_url": null,
+      "author": "Création originale pour ce pack (Codex)",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "bytes": 30424,
+      "sha256": "b97810dcb3f213d38b00d0bf6770a7144d00df829ebaaff93d229ca89a0c65f5",
+      "triangles": 996,
+      "embedded_images": [],
+      "extensions_used": [],
+      "extensions_required": [],
+      "validation": {
+        "errors": 0,
+        "warnings": 0,
+        "warning_codes": []
+      },
+      "cartel": "Kinect capte les mouvements du corps grâce à ses capteurs. Il permet de jouer à certains jeux de la Xbox 360 sans tenir de manette."
+    },
+    {
+      "id": "ipad-2010",
+      "name": "iPad 2010",
+      "reference_year": 2010,
+      "description": "Première génération",
+      "path": "assets/models/museum/ipad-2010.glb",
+      "status": "original_low_poly",
+      "url": null,
+      "download_url": null,
+      "author": "Création originale pour ce pack (Codex)",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "bytes": 6344,
+      "sha256": "7fb2709b8c22d52d1ca8dfb76205e13f7b9ddade83007d9e54b94703841dd8c2",
+      "triangles": 132,
+      "embedded_images": [],
+      "extensions_used": [],
+      "extensions_required": [],
+      "validation": {
+        "errors": 0,
+        "warnings": 0,
+        "warning_codes": []
+      },
+      "cartel": "Le premier iPad transpose les gestes tactiles de l’iPhone sur un grand écran. Son format se prête notamment à la lecture, au dessin et à la vidéo."
+    },
+    {
+      "id": "siri",
+      "name": "Siri",
+      "reference_year": 2011,
+      "description": "Onde vocale, intégration à l’iPhone",
+      "path": "assets/models/museum/siri.glb",
+      "status": "original_low_poly",
+      "url": null,
+      "download_url": null,
+      "author": "Création originale pour ce pack (Codex)",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "bytes": 87732,
+      "sha256": "290344b5e9a8bf0bd0e65166106055861cd28fae0488c2d41a0d322e23903ab3",
+      "triangles": 4136,
+      "embedded_images": [],
+      "extensions_used": [],
+      "extensions_required": [],
+      "validation": {
+        "errors": 0,
+        "warnings": 0,
+        "warning_codes": []
+      },
+      "cartel": "Siri arrive sur l’iPhone 4S en 2011. L’assistant vocal transforme des demandes parlées en actions comme lancer un appel ou créer un rappel."
+    },
+    {
+      "id": "raspberry-pi",
+      "name": "Raspberry Pi",
+      "reference_year": 2012,
+      "description": "Carte inspirée du premier Model B",
+      "path": "assets/models/museum/raspberry-pi.glb",
+      "status": "original_low_poly",
+      "url": null,
+      "download_url": null,
+      "author": "Création originale pour ce pack (Codex)",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "bytes": 33412,
+      "sha256": "6b68721f6d735b3919c9d3cd34d5b7951eff2303bb48ebf90d784146eefc5c84",
+      "triangles": 948,
+      "embedded_images": [],
+      "extensions_used": [],
+      "extensions_required": [],
+      "validation": {
+        "errors": 0,
+        "warnings": 0,
+        "warning_codes": []
+      },
+      "cartel": "Le Raspberry Pi est un petit ordinateur sur une seule carte. Sa première version vise à rendre l’apprentissage de l’informatique plus accessible."
+    },
+    {
+      "id": "adn-crispr",
+      "name": "ADN CRISPR",
+      "reference_year": 2012,
+      "description": "Double hélice et forme symbolique de Cas9",
+      "path": "assets/models/museum/adn-crispr.glb",
+      "status": "original_low_poly",
+      "url": null,
+      "download_url": null,
+      "author": "Création originale pour ce pack (Codex)",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "bytes": 341216,
+      "sha256": "cffe933506dc66c51fdeb1589d9cb0a21058e3ed554144efbba73b122974f61c",
+      "triangles": 16128,
+      "embedded_images": [],
+      "extensions_used": [],
+      "extensions_required": [],
+      "validation": {
+        "errors": 0,
+        "warnings": 0,
+        "warning_codes": []
+      },
+      "cartel": "En 2012, des chercheurs montrent que CRISPR-Cas9 peut servir d’outil programmable pour cibler l’ADN. La sculpture représente la double hélice et la protéine Cas9 de manière schématique."
+    },
+    {
+      "id": "dji-phantom",
+      "name": "DJI Phantom",
+      "reference_year": 2013,
+      "description": "Quadricoptère inspiré de la première génération",
+      "path": "assets/models/museum/dji-phantom.glb",
+      "status": "original_low_poly",
+      "url": null,
+      "download_url": null,
+      "author": "Création originale pour ce pack (Codex)",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "bytes": 61728,
+      "sha256": "4bcc5b6e85a84575c4058455e1c22007588809fe891e9a9deef76649634c7fa3",
+      "triangles": 2152,
+      "embedded_images": [],
+      "extensions_used": [],
+      "extensions_required": [],
+      "validation": {
+        "errors": 0,
+        "warnings": 0,
+        "warning_codes": []
+      },
+      "alternative": {
+        "site": "Poly Pizza",
+        "url": "https://poly.pizza/m/3Ae_y67lzvd",
+        "author": "Silly Fear",
+        "license": "CC-BY-3.0",
+        "status": "verification_web_du_telechargement_non_effectuee",
+        "note": "Série Phantom, variante exacte non précisée."
+      },
+      "cartel": "Le Phantom est un quadricoptère prêt à voler destiné au grand public. La gamme contribue à rendre la prise de vues aériennes plus accessible."
+    },
+    {
+      "id": "google-glass",
+      "name": "Google Glass",
+      "reference_year": 2013,
+      "description": "Édition Explorer",
+      "path": "assets/models/museum/google-glass.glb",
+      "status": "original_low_poly",
+      "url": null,
+      "download_url": null,
+      "author": "Création originale pour ce pack (Codex)",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "bytes": 23012,
+      "sha256": "da6805219038594b57688e710104bb7247a5d8f10d839c7178ad33e7cdf06400",
+      "triangles": 724,
+      "embedded_images": [],
+      "extensions_used": [],
+      "extensions_required": [],
+      "validation": {
+        "errors": 0,
+        "warnings": 0,
+        "warning_codes": []
+      },
+      "cartel": "Les Google Glass placent un petit écran dans le champ de vision. L’édition Explorer expérimente la consultation d’informations et la capture d’images en gardant les mains libres."
+    },
+    {
+      "id": "amazon-echo",
+      "name": "Amazon Echo",
+      "reference_year": 2014,
+      "description": "Première génération, lancement sur invitation",
+      "path": "assets/models/museum/amazon-echo.glb",
+      "status": "original_low_poly",
+      "url": null,
+      "download_url": null,
+      "author": "Création originale pour ce pack (Codex)",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "bytes": 244948,
+      "sha256": "bdf388334fdbbcab29bedda5a6ef3d8381dba741dc36f7b3962fee694e4eb5de",
+      "triangles": 8544,
+      "embedded_images": [],
+      "extensions_used": [],
+      "extensions_required": [],
+      "validation": {
+        "errors": 0,
+        "warnings": 0,
+        "warning_codes": []
+      },
+      "cartel": "L’Echo est une enceinte connectée qui répond aux commandes vocales via Alexa. Elle permet notamment de lancer de la musique ou de demander la météo."
+    },
+    {
+      "id": "apple-watch",
+      "name": "Apple Watch",
+      "reference_year": 2015,
+      "description": "Première génération, mise en vente",
+      "path": "assets/models/museum/apple-watch.glb",
+      "status": "original_low_poly",
+      "url": null,
+      "download_url": null,
+      "author": "Création originale pour ce pack (Codex)",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "bytes": 421592,
+      "sha256": "9eafe6356c06b9e58e99b49d49f7568cf1bd87af222652ef686a587b3840438c",
+      "triangles": 22264,
+      "embedded_images": [],
+      "extensions_used": [],
+      "extensions_required": [],
+      "validation": {
+        "errors": 0,
+        "warnings": 0,
+        "warning_codes": []
+      },
+      "cartel": "La première Apple Watch combine notifications, applications et suivi de l’activité au poignet. Sa couronne numérique sert à défiler et à naviguer."
+    },
+    {
+      "id": "falcon-9",
+      "name": "Falcon 9",
+      "reference_year": 2010,
+      "description": "Premier vol de la famille en 2010, variante du fichier non confirmée",
+      "path": "assets/models/museum/falcon-9.glb",
+      "status": "telecharge_converti",
+      "url": "https://commons.wikimedia.org/wiki/File:Falcon_9.stl",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Falcon_9.stl",
+      "author": "Fac-tory-o",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "bytes": 20735584,
+      "sha256": "b29281b807a2b75dadd381c71722a29b3128434cd05a7e31a778494aed20c052",
+      "triangles": 1113608,
+      "embedded_images": [],
+      "extensions_used": [],
+      "extensions_required": [],
+      "validation": {
+        "errors": 0,
+        "warnings": 0,
+        "warning_codes": []
+      },
+      "modification": "STL converti en GLB avec trimesh, axe vertical +Y et base à zéro.",
+      "source_sha256": "039ba55f9231eda0efc936bdea76a277c046e418766dd98cf0d37623ff0d3b7e",
+      "cartel": "Falcon 9 effectue son premier vol en 2010. Les versions suivantes permettent à SpaceX de récupérer et de réutiliser le premier étage."
+    },
+    {
+      "id": "oculus-rift",
+      "name": "Oculus Rift",
+      "reference_year": 2016,
+      "description": "Version commerciale CV1",
+      "path": "assets/models/museum/oculus-rift.glb",
+      "status": "original_low_poly",
+      "url": null,
+      "download_url": null,
+      "author": "Création originale pour ce pack (Codex)",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "bytes": 47796,
+      "sha256": "4c779d1bfde660dc2285143cf19fd57174a6a94a6c8ca37794beeefb7b5437c3",
+      "triangles": 1704,
+      "embedded_images": [],
+      "extensions_used": [],
+      "extensions_required": [],
+      "validation": {
+        "errors": 0,
+        "warnings": 0,
+        "warning_codes": []
+      },
+      "cartel": "La version commerciale de l’Oculus Rift arrive en 2016. Le casque associe un affichage stéréoscopique au suivi des mouvements de la tête."
+    },
+    {
+      "id": "alphago",
+      "name": "AlphaGo",
+      "reference_year": 2016,
+      "description": "Plateau de go 19 × 19, disposition illustrative",
+      "path": "assets/models/museum/alphago.glb",
+      "status": "original_low_poly",
+      "url": null,
+      "download_url": null,
+      "author": "Création originale pour ce pack (Codex)",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "bytes": 168304,
+      "sha256": "66e123b8c0a4154cc88a0262aa5a6c613853d10ded5520a582abe9641b4d99e1",
+      "triangles": 6228,
+      "embedded_images": [],
+      "extensions_used": [],
+      "extensions_required": [],
+      "validation": {
+        "errors": 0,
+        "warnings": 0,
+        "warning_codes": []
+      },
+      "cartel": "En 2016, AlphaGo bat Lee Sedol lors d’un match de go. Le programme combine des réseaux neuronaux et une recherche des coups possibles."
+    },
+    {
+      "id": "transformer",
+      "name": "Transformer",
+      "reference_year": 2017,
+      "description": "Schéma stylisé évoquant le réseau neuronal",
+      "path": "assets/models/museum/transformer.glb",
+      "status": "original_low_poly",
+      "url": null,
+      "download_url": null,
+      "author": "Création originale pour ce pack (Codex)",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "bytes": 124548,
+      "sha256": "3711500fc2bf0b8ffb62aa19953cb76cb3b507d43616d7e1e6fec174d5138184",
+      "triangles": 6228,
+      "embedded_images": [],
+      "extensions_used": [],
+      "extensions_required": [],
+      "validation": {
+        "errors": 0,
+        "warnings": 0,
+        "warning_codes": []
+      },
+      "cartel": "Présenté en 2017, le Transformer s’appuie sur des mécanismes d’attention pour relier les éléments d’une séquence. Cette architecture sert ensuite de base à de nombreux modèles de langage."
+    },
+    {
+      "id": "nintendo-switch",
+      "name": "Nintendo Switch",
+      "reference_year": 2017,
+      "description": "Console de première génération",
+      "path": "assets/models/museum/nintendo-switch.glb",
+      "status": "original_low_poly",
+      "url": null,
+      "download_url": null,
+      "author": "Création originale pour ce pack (Codex)",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "bytes": 26264,
+      "sha256": "22303d2204e1ba0c94748b9015791d6a15d9e0e76d5a5c5dcfefcbc9ac63e7f7",
+      "triangles": 816,
+      "embedded_images": [],
+      "extensions_used": [],
+      "extensions_required": [],
+      "validation": {
+        "errors": 0,
+        "warnings": 0,
+        "warning_codes": []
+      },
+      "alternative": {
+        "site": "Sketchfab",
+        "url": "https://sketchfab.com/3d-models/nintendo-switch-low-poly-db71865c152246308350d2288dde1c9c",
+        "author": "walkingman5032",
+        "license": "CC BY",
+        "status": "compte_sketchfab_requis",
+        "note": null
+      },
+      "cartel": "La Switch associe une console portable à une station d’accueil pour jouer sur téléviseur. Ses manettes détachables permettent de changer de configuration."
+    },
+    {
+      "id": "nvidia-rtx-2080",
+      "name": "NVIDIA RTX 2080",
+      "reference_year": 2018,
+      "description": "Carte graphique à deux ventilateurs",
+      "path": "assets/models/museum/nvidia-rtx-2080.glb",
+      "status": "original_low_poly",
+      "url": null,
+      "download_url": null,
+      "author": "Création originale pour ce pack (Codex)",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "bytes": 40276,
+      "sha256": "36a539e37b6c30f3c66b972e8e8cb42be735ca53c01e123d836a7bdfbc701430",
+      "triangles": 1312,
+      "embedded_images": [],
+      "extensions_used": [],
+      "extensions_required": [],
+      "validation": {
+        "errors": 0,
+        "warnings": 0,
+        "warning_codes": []
+      },
+      "cartel": "La GeForce RTX 2080 intègre des unités spécialisées pour accélérer le lancer de rayons. Elles rendent certains effets d’éclairage et de réflexion possibles en temps réel."
+    },
+    {
+      "id": "galaxy-fold",
+      "name": "Galaxy Fold",
+      "reference_year": 2019,
+      "description": "Première génération, téléphone ouvert",
+      "path": "assets/models/museum/galaxy-fold.glb",
+      "status": "original_low_poly",
+      "url": null,
+      "download_url": null,
+      "author": "Création originale pour ce pack (Codex)",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "bytes": 19152,
+      "sha256": "5715b7a5536187cabd16bc31461fb2cbd40c592a2018fca56e68cf1a588c5e2a",
+      "triangles": 492,
+      "embedded_images": [],
+      "extensions_used": [],
+      "extensions_required": [],
+      "validation": {
+        "errors": 0,
+        "warnings": 0,
+        "warning_codes": []
+      },
+      "cartel": "Le premier Galaxy Fold ouvre un écran souple au format proche d’une petite tablette. Un second écran reste utilisable quand l’appareil est replié."
+    },
+    {
+      "id": "antenne-5g",
+      "name": "Antenne 5G",
+      "reference_year": 2019,
+      "description": "Relais stylisé, repère des premiers réseaux commerciaux mobiles",
+      "path": "assets/models/museum/antenne-5g.glb",
+      "status": "original_low_poly",
+      "url": null,
+      "download_url": null,
+      "author": "Création originale pour ce pack (Codex)",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "bytes": 15344,
+      "sha256": "7c3a2e52de9def27bcdf5328e9eb6841c73f086da49e3012a007a8dc67a3e3bf",
+      "triangles": 396,
+      "embedded_images": [],
+      "extensions_used": [],
+      "extensions_required": [],
+      "validation": {
+        "errors": 0,
+        "warnings": 0,
+        "warning_codes": []
+      },
+      "cartel": "Les premiers réseaux mobiles 5G commerciaux se déploient à partir de 2019. Les antennes servent à desservir les appareils mobiles avec davantage de capacité selon le réseau."
+    },
+    {
+      "id": "apple-m1",
+      "name": "Apple M1",
+      "reference_year": 2020,
+      "description": "Puce et boîtier stylisés",
+      "path": "assets/models/museum/apple-m1.glb",
+      "status": "original_low_poly",
+      "url": null,
+      "download_url": null,
+      "author": "Création originale pour ce pack (Codex)",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "bytes": 23860,
+      "sha256": "d8ddd643474ad5840b7b5de12676f90e0475a132614b2e24b60b4030dd3cdcf1",
+      "triangles": 660,
+      "embedded_images": [],
+      "extensions_used": [],
+      "extensions_required": [],
+      "validation": {
+        "errors": 0,
+        "warnings": 0,
+        "warning_codes": []
+      },
+      "cartel": "Le M1 est la première puce Apple Silicon utilisée dans des Mac. Il réunit le processeur, le circuit graphique et d’autres fonctions sur un même système."
+    },
+    {
+      "id": "perseverance",
+      "name": "Perseverance",
+      "reference_year": 2021,
+      "description": "Atterrissage sur Mars en 2021, lancement en 2020",
+      "path": "assets/models/museum/perseverance.glb",
+      "status": "telecharge_reencode",
+      "url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/Mars%202020%20Perseverance%20Rover/Mars%202020%20Perseverance%20Rover.glb",
+      "download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/Mars%202020%20Perseverance%20Rover/Mars%202020%20Perseverance%20Rover.glb",
+      "author": "NASA/JPL-Caltech",
+      "license": "Domaine public aux États-Unis selon les indications du dépôt et les directives NASA",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "bytes": 19176460,
+      "sha256": "30d9cb6d19fe07ee3dc6ef46e3cdd537fc1852d522a0f39f6f675c7454f87ada",
+      "triangles": 199521,
+      "embedded_images": [
+        {
+          "format": "PNG",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "format": "JPEG",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "format": "PNG",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "format": "JPEG",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "format": "PNG",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "format": "JPEG",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "format": "PNG",
+          "width": 64,
+          "height": 64
+        },
+        {
+          "format": "PNG",
+          "width": 64,
+          "height": 64
+        },
+        {
+          "format": "PNG",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "format": "JPEG",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "format": "PNG",
+          "width": 128,
+          "height": 128
+        },
+        {
+          "format": "PNG",
+          "width": 128,
+          "height": 128
+        },
+        {
+          "format": "PNG",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "format": "JPEG",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "format": "PNG",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "format": "JPEG",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "format": "PNG",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "format": "JPEG",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "format": "PNG",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "format": "JPEG",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "format": "PNG",
+          "width": 1024,
+          "height": 512
+        },
+        {
+          "format": "JPEG",
+          "width": 1024,
+          "height": 512
+        },
+        {
+          "format": "PNG",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "format": "JPEG",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "format": "PNG",
+          "width": 256,
+          "height": 256
+        },
+        {
+          "format": "JPEG",
+          "width": 256,
+          "height": 256
+        },
+        {
+          "format": "PNG",
+          "width": 256,
+          "height": 256
+        },
+        {
+          "format": "JPEG",
+          "width": 256,
+          "height": 256
+        },
+        {
+          "format": "PNG",
+          "width": 256,
+          "height": 256
+        },
+        {
+          "format": "JPEG",
+          "width": 256,
+          "height": 256
+        },
+        {
+          "format": "PNG",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "format": "PNG",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "format": "PNG",
+          "width": 512,
+          "height": 512
+        },
+        {
+          "format": "JPEG",
+          "width": 512,
+          "height": 512
+        },
+        {
+          "format": "PNG",
+          "width": 512,
+          "height": 512
+        },
+        {
+          "format": "JPEG",
+          "width": 512,
+          "height": 512
+        },
+        {
+          "format": "PNG",
+          "width": 512,
+          "height": 512
+        },
+        {
+          "format": "JPEG",
+          "width": 512,
+          "height": 512
+        },
+        {
+          "format": "PNG",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "format": "PNG",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "format": "PNG",
+          "width": 512,
+          "height": 512
+        },
+        {
+          "format": "JPEG",
+          "width": 512,
+          "height": 512
+        },
+        {
+          "format": "PNG",
+          "width": 512,
+          "height": 512
+        },
+        {
+          "format": "JPEG",
+          "width": 512,
+          "height": 512
+        }
+      ],
+      "extensions_used": [
+        "KHR_materials_clearcoat",
+        "KHR_materials_ior",
+        "KHR_materials_specular",
+        "KHR_materials_transmission"
+      ],
+      "extensions_required": [],
+      "validation": {
+        "errors": 0,
+        "warnings": 17,
+        "warning_codes": [
+          "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE"
+        ]
+      },
+      "source_sha256": "10db7c03a5e63a5a3b3e7baa6243aa4918ba045fa8ff0a731d0217491adc727f",
+      "modification": "Géométrie Draco décodée et réexportée. Images WebP intégrées converties en PNG.",
+      "cartel": "Perseverance se pose sur Mars en février 2021 dans le cratère Jezero. Le rover étudie les roches et collecte des échantillons."
+    },
+    {
+      "id": "james-webb",
+      "name": "James Webb",
+      "reference_year": 2021,
+      "description": "Lancement en 2021, premières images en 2022",
+      "path": "assets/models/museum/james-webb.glb",
+      "status": "telecharge_reencode",
+      "url": "https://github.com/nasa/NASA-3D-Resources/blob/master/3D%20Models/James%20Webb%20Space%20Telescope%20%28B%29/James%20Webb%20Space%20Telescope%20%28B%29.glb",
+      "download_url": "https://raw.githubusercontent.com/nasa/NASA-3D-Resources/master/3D%20Models/James%20Webb%20Space%20Telescope%20%28B%29/James%20Webb%20Space%20Telescope%20%28B%29.glb",
+      "author": "NASA",
+      "license": "Domaine public aux États-Unis selon les indications du dépôt et les directives NASA",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "bytes": 10477464,
+      "sha256": "d4bd0b8f0aaffdf257aa3adcc29335f880bc9291d93f118139a3c65bf139bae6",
+      "triangles": 99239,
+      "embedded_images": [],
+      "extensions_used": [],
+      "extensions_required": [],
+      "validation": {
+        "errors": 0,
+        "warnings": 0,
+        "warning_codes": []
+      },
+      "source_sha256": "4958e61e5a564f2efcc32cd516b9d36ea0b9bc644f64dbcfe182ce8a422ae526",
+      "modification": "Géométrie Draco décodée et réexportée. Matériaux intégrés.",
+      "cartel": "Le télescope James Webb est lancé en décembre 2021. Son miroir segmenté observe principalement dans l’infrarouge."
+    },
+    {
+      "id": "chatgpt-terminal",
+      "name": "ChatGPT",
+      "reference_year": 2022,
+      "description": "Terminal d’exposition stylisé, repère du lancement public",
+      "path": "assets/models/museum/chatgpt-terminal.glb",
+      "status": "original_low_poly",
+      "url": null,
+      "download_url": null,
+      "author": "Création originale pour ce pack (Codex)",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "bytes": 21608,
+      "sha256": "81deb76d00073ce7d3865e8397b2fde9316f9d0343a6cb2fbcfaa2f395d78b88",
+      "triangles": 564,
+      "embedded_images": [],
+      "extensions_used": [],
+      "extensions_required": [],
+      "validation": {
+        "errors": 0,
+        "warnings": 0,
+        "warning_codes": []
+      },
+      "cartel": "ChatGPT devient accessible au public en 2022 sous forme de conversation écrite. Le terminal représente son interface de manière symbolique."
+    },
+    {
+      "id": "apple-vision-pro",
+      "name": "Apple Vision Pro",
+      "reference_year": 2024,
+      "description": "Première mise en vente, annonce en 2023",
+      "path": "assets/models/museum/apple-vision-pro.glb",
+      "status": "original_low_poly",
+      "url": null,
+      "download_url": null,
+      "author": "Création originale pour ce pack (Codex)",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "bytes": 68076,
+      "sha256": "490d7cc0047521092237b84145d57940101862d02bd485ff3256ebf191800583",
+      "triangles": 2400,
+      "embedded_images": [],
+      "extensions_used": [],
+      "extensions_required": [],
+      "validation": {
+        "errors": 0,
+        "warnings": 0,
+        "warning_codes": []
+      },
+      "alternative": {
+        "site": "Sketchfab",
+        "url": "https://sketchfab.com/3d-models/apple-vision-pro-3341d1f3f75e41b59fcedd1f46f03d56",
+        "author": "DextonOfficial",
+        "license": "CC BY",
+        "status": "compte_sketchfab_requis",
+        "note": null
+      },
+      "cartel": "L’Apple Vision Pro affiche des applications dans l’environnement de l’utilisateur. Le casque se commande notamment avec le regard et les gestes."
+    },
+    {
+      "id": "switch-2",
+      "name": "Nintendo Switch 2",
+      "reference_year": 2025,
+      "description": "Console de deuxième génération",
+      "path": "assets/models/museum/switch-2.glb",
+      "status": "original_low_poly",
+      "url": null,
+      "download_url": null,
+      "author": "Création originale pour ce pack (Codex)",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "bytes": 26652,
+      "sha256": "ac0d4a4e75a1501770b4a4e127218c322fbd2621cbfa3125736f2a511ef83fba",
+      "triangles": 828,
+      "embedded_images": [],
+      "extensions_used": [],
+      "extensions_required": [],
+      "validation": {
+        "errors": 0,
+        "warnings": 0,
+        "warning_codes": []
+      },
+      "alternative": {
+        "site": "Sketchfab",
+        "url": "https://sketchfab.com/3d-models/nintendo-switch-2-realistic-3d-model-03e83c4832fc4cdcacb7724937509908",
+        "author": "NAIT Studio",
+        "license": "CC BY",
+        "status": "compte_sketchfab_requis",
+        "note": null
+      },
+      "cartel": "La Switch 2 reprend le principe de la console hybride lancée en 2017. Elle apporte notamment un écran plus grand et des manettes à fixation magnétique."
+    },
+    {
+      "id": "radio-galet",
+      "name": "Radio Galet",
+      "reference_year": 2026,
+      "description": "À la première panne du quartier, les voisins posent ces balises sur leurs balcons. Chaque Galet transmet au suivant les messages de la rue.",
+      "fiction": true,
+      "path": "assets/models/museum/radio-galet.glb",
+      "status": "downloaded",
+      "url": "https://opengameart.org/content/space-kit-remade",
+      "source_model": "machine_wireless",
+      "download_url": "https://opengameart.org/sites/default/files/spacekit_2.0.zip",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "bytes": 13420,
+      "sha256": "9d49e70d51515bc38628fb0d6e43f4eda7f9cd5326882fd02e8815e61f2259d7",
+      "triangles": 174,
+      "embedded_images": [],
+      "extensions_used": [
+        "KHR_materials_unlit"
+      ],
+      "extensions_required": []
+    },
+    {
+      "id": "consigne-frisson",
+      "name": "Consigne Frisson",
+      "reference_year": 2027,
+      "description": "Les maraîchers déposent leur récolte dans ces fûts frais. Le tram du matin les échange contre les fûts vides des cantines.",
+      "fiction": true,
+      "path": "assets/models/museum/consigne-frisson.glb",
+      "status": "downloaded",
+      "url": "https://opengameart.org/content/space-kit-remade",
+      "source_model": "barrels_rail",
+      "download_url": "https://opengameart.org/sites/default/files/spacekit_2.0.zip",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "bytes": 30276,
+      "sha256": "7483f36869ee61c67653a16f6d584d9d5340afc123d1539728062088407aa3ec",
+      "triangles": 428,
+      "embedded_images": [],
+      "extensions_used": [
+        "KHR_materials_unlit"
+      ],
+      "extensions_required": []
+    },
+    {
+      "id": "orgue-de-pluie",
+      "name": "Orgue de pluie",
+      "reference_year": 2028,
+      "description": "Les gouttières du musée chantent quand les bacs du potager sont pleins. Un tuyau bifurque alors vers la mare des grenouilles.",
+      "fiction": true,
+      "path": "assets/models/museum/orgue-de-pluie.glb",
+      "status": "downloaded",
+      "url": "https://opengameart.org/content/space-kit-remade",
+      "source_model": "pipe_split",
+      "download_url": "https://opengameart.org/sites/default/files/spacekit_2.0.zip",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "bytes": 10220,
+      "sha256": "e8a8f5ee14f61407eb874276f077818f706f8eaaafd71f205fb83b1763b73cb3",
+      "triangles": 142,
+      "embedded_images": [],
+      "extensions_used": [
+        "KHR_materials_unlit"
+      ],
+      "extensions_required": []
+    },
+    {
+      "id": "table-des-mains",
+      "name": "La Table des mains",
+      "reference_year": 2029,
+      "description": "À l’atelier de Pilouterie, on démonte un objet devant la caméra. La table en garde un mode d’emploi que le prochain visiteur peut suivre geste par geste.",
+      "fiction": true,
+      "path": "assets/models/museum/table-des-mains.glb",
+      "status": "downloaded",
+      "url": "https://opengameart.org/content/space-kit-remade",
+      "source_model": "desk_computer",
+      "download_url": "https://opengameart.org/sites/default/files/spacekit_2.0.zip",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "bytes": 6972,
+      "sha256": "a2a6c536db930352553d56833870956ec2790e8c6a71d4a2f93358cce36d12e3",
+      "triangles": 88,
+      "embedded_images": [],
+      "extensions_used": [
+        "KHR_materials_unlit"
+      ],
+      "extensions_required": []
+    },
+    {
+      "id": "marmite-de-nuit",
+      "name": "Marmite de nuit",
+      "reference_year": 2030,
+      "description": "Sous sa coque, un bain de sel garde la chaleur de l’après-midi. À minuit, les bénévoles servent encore la soupe sans rallumer le feu.",
+      "fiction": true,
+      "path": "assets/models/museum/marmite-de-nuit.glb",
+      "status": "downloaded",
+      "url": "https://opengameart.org/content/space-kit-remade",
+      "source_model": "machine_barrelLarge",
+      "download_url": "https://opengameart.org/sites/default/files/spacekit_2.0.zip",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "bytes": 13880,
+      "sha256": "3c156127373395cd45bfb7772936c56b06e4bcf33101da7a5030f17e5d8acae5",
+      "triangles": 192,
+      "embedded_images": [],
+      "extensions_used": [
+        "KHR_materials_unlit"
+      ],
+      "extensions_required": []
+    },
+    {
+      "id": "wagon-verger",
+      "name": "Wagon Verger",
+      "reference_year": 2031,
+      "description": "Les pépiniéristes ont transformé un vieux wagon en verger roulant. Au printemps, chaque village garde un pommier et confie une bouture au suivant.",
+      "fiction": true,
+      "path": "assets/models/museum/wagon-verger.glb",
+      "status": "downloaded",
+      "url": "https://opengameart.org/content/space-kit-remade",
+      "source_model": "monorail_trainCargo",
+      "download_url": "https://opengameart.org/sites/default/files/spacekit_2.0.zip",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "bytes": 51296,
+      "sha256": "cd8fabcc862ed1d517225082df1a6e32090ca0211cd1cf5d16db4ec9e460057f",
+      "triangles": 816,
+      "embedded_images": [],
+      "extensions_used": [
+        "KHR_materials_unlit"
+      ],
+      "extensions_required": []
+    },
+    {
+      "id": "toit-luciole",
+      "name": "Le Toit Luciole",
+      "reference_year": 2032,
+      "description": "La serre de la gare ouvre ses pétales de verre quand la nuit est fraîche. Le matin, la rosée récoltée descend jusqu’aux semis.",
+      "fiction": true,
+      "path": "assets/models/museum/toit-luciole.glb",
+      "status": "downloaded",
+      "url": "https://opengameart.org/content/space-kit-remade",
+      "source_model": "hangar_roundGlass",
+      "download_url": "https://opengameart.org/sites/default/files/spacekit_2.0.zip",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "bytes": 10076,
+      "sha256": "6b6346d95b90b8c012880832cef3969a108ae2b153bef8e2106b27997e33d601",
+      "triangles": 113,
+      "embedded_images": [],
+      "extensions_used": [
+        "KHR_materials_unlit"
+      ],
+      "extensions_required": []
+    },
+    {
+      "id": "grillon-des-dunes",
+      "name": "Grillon des dunes",
+      "reference_year": 2033,
+      "description": "Ce petit arpenteur suit les traces du vent dans le sable. Les enfants plantent les oyats là où ses roues dessinent un cercle.",
+      "fiction": true,
+      "path": "assets/models/museum/grillon-des-dunes.glb",
+      "status": "downloaded",
+      "url": "https://opengameart.org/content/space-kit-remade",
+      "source_model": "rover",
+      "download_url": "https://opengameart.org/sites/default/files/spacekit_2.0.zip",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "bytes": 13384,
+      "sha256": "9784549775017e540ab84e6fc0eb8a1902dbeff9ba4285cecb97c086d2937fa5",
+      "triangles": 172,
+      "embedded_images": [],
+      "extensions_used": [
+        "KHR_materials_unlit"
+      ],
+      "extensions_required": []
+    },
+    {
+      "id": "parabole-des-baleines",
+      "name": "Oreille du large",
+      "reference_year": 2034,
+      "description": "Les bouées du port lui transmettent le chant des baleines. Quand un groupe approche, le phare invite les ferries à ralentir.",
+      "fiction": true,
+      "path": "assets/models/museum/parabole-des-baleines.glb",
+      "status": "downloaded",
+      "url": "https://opengameart.org/content/space-kit-remade",
+      "source_model": "satelliteDish",
+      "download_url": "https://opengameart.org/sites/default/files/spacekit_2.0.zip",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "bytes": 19528,
+      "sha256": "db27a561b66fabda45a6ce2bcf41d650852e89e15bb9f63b68133ad1293aed8b",
+      "triangles": 274,
+      "embedded_images": [],
+      "extensions_used": [
+        "KHR_materials_unlit"
+      ],
+      "extensions_required": []
+    },
+    {
+      "id": "passe-lucioles",
+      "name": "Passe-Lucioles",
+      "reference_year": 2035,
+      "description": "La nuit, cette porte ouvre aux insectes un couloir sombre entre deux parcs. Son premier usager recensé fut un papillon de la taille d’un ticket de tram.",
+      "fiction": true,
+      "path": "assets/models/museum/passe-lucioles.glb",
+      "status": "downloaded",
+      "url": "https://opengameart.org/content/space-kit-remade",
+      "source_model": "gate_complex",
+      "download_url": "https://opengameart.org/sites/default/files/spacekit_2.0.zip",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "bytes": 29912,
+      "sha256": "6c0914bd5886928760fab54fc602aafd1441314a7c08c9cd30fad2a3f9191b90",
+      "triangles": 460,
+      "embedded_images": [],
+      "extensions_used": [
+        "KHR_materials_unlit"
+      ],
+      "extensions_required": []
+    },
+    {
+      "id": "bobine-des-marees",
+      "name": "Bobine des marées",
+      "reference_year": 2036,
+      "description": "Les quais montent et descendent deux fois par jour. Une bobine sous le ponton transforme ce lent mouvement en lumière pour le marché aux poissons.",
+      "fiction": true,
+      "path": "assets/models/museum/bobine-des-marees.glb",
+      "status": "downloaded",
+      "url": "https://opengameart.org/content/space-kit-remade",
+      "source_model": "machine_generator",
+      "download_url": "https://opengameart.org/sites/default/files/spacekit_2.0.zip",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "bytes": 28044,
+      "sha256": "98e8ac6aceada3b2483ed1eceb59bff7190ee774edac799350ccc11ad140f7f3",
+      "triangles": 406,
+      "embedded_images": [],
+      "extensions_used": [
+        "KHR_materials_unlit"
+      ],
+      "extensions_required": []
+    },
+    {
+      "id": "navette-recousue",
+      "name": "La Recousue",
+      "reference_year": 2037,
+      "description": "Son aile gauche vient d’un planeur et sa soute d’un ancien tram. Les mécaniciennes de trois îles se partagent le même carnet de réparation.",
+      "fiction": true,
+      "path": "assets/models/museum/navette-recousue.glb",
+      "status": "downloaded",
+      "url": "https://opengameart.org/content/space-kit-remade",
+      "source_model": "craft_cargoB",
+      "download_url": "https://opengameart.org/sites/default/files/spacekit_2.0.zip",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "bytes": 26308,
+      "sha256": "8da33a720ed3b208938a969864d6b0a64a51b7715f71d102ecad0a5f71412b8c",
+      "triangles": 380,
+      "embedded_images": [],
+      "extensions_used": [
+        "KHR_materials_unlit"
+      ],
+      "extensions_required": []
+    },
+    {
+      "id": "bibliorail",
+      "name": "Bibliorail",
+      "reference_year": 2038,
+      "description": "Dans cette voiture, le billet de train sert aussi de carte de bibliothèque. On peut rendre son livre trois vallées plus loin.",
+      "fiction": true,
+      "path": "assets/models/museum/bibliorail.glb",
+      "status": "downloaded",
+      "url": "https://opengameart.org/content/space-kit-remade",
+      "source_model": "monorail_trainPassenger",
+      "download_url": "https://opengameart.org/sites/default/files/spacekit_2.0.zip",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "bytes": 12464,
+      "sha256": "1d18442a9f11fb2af12acdc035743bbebc9abd77e458650f3ccdfff706e9a024",
+      "triangles": 164,
+      "embedded_images": [],
+      "extensions_used": [
+        "KHR_materials_unlit"
+      ],
+      "extensions_required": []
+    },
+    {
+      "id": "valise-de-brume",
+      "name": "Valise de brume",
+      "reference_year": 2039,
+      "description": "La nuit, sa membrane déplissée accroche les gouttes du brouillard. Une fois repliée, la valise transporte l’eau jusqu’au refuge.",
+      "fiction": true,
+      "path": "assets/models/museum/valise-de-brume.glb",
+      "status": "downloaded",
+      "url": "https://opengameart.org/content/space-kit-remade",
+      "source_model": "machine_barrel",
+      "download_url": "https://opengameart.org/sites/default/files/spacekit_2.0.zip",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "bytes": 23960,
+      "sha256": "ecd46823928292bbb01718966bd4602a71e37a09320f3ba232d9044e909ce4ed",
+      "triangles": 338,
+      "embedded_images": [],
+      "extensions_used": [
+        "KHR_materials_unlit"
+      ],
+      "extensions_required": []
+    },
+    {
+      "id": "abeille-des-glaces",
+      "name": "Abeille des glaces",
+      "reference_year": 2040,
+      "description": "Son ventre effleure la banquise pour en écouter les craquements. Elle rentre au village avec le tracé du passage le plus stable.",
+      "fiction": true,
+      "path": "assets/models/museum/abeille-des-glaces.glb",
+      "status": "downloaded",
+      "url": "https://opengameart.org/content/space-kit-remade",
+      "source_model": "craft_speederC",
+      "download_url": "https://opengameart.org/sites/default/files/spacekit_2.0.zip",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "bytes": 20528,
+      "sha256": "ed009e13d8ef649d26ec0215f20c2f600cc35dc4b52deea1cb8cfe5bd11ee084",
+      "triangles": 292,
+      "embedded_images": [],
+      "extensions_used": [
+        "KHR_materials_unlit"
+      ],
+      "extensions_required": []
+    },
+    {
+      "id": "atelier-orbite",
+      "name": "Atelier en orbite",
+      "reference_year": 2041,
+      "description": "On y démonte les satellites fatigués. Les panneaux, les vis et même la poignée de la première porte ont déjà fait plusieurs fois le tour de la Terre.",
+      "fiction": true,
+      "path": "assets/models/museum/atelier-orbite.glb",
+      "status": "downloaded",
+      "url": "https://opengameart.org/content/space-kit-remade",
+      "source_model": "hangar_largeB",
+      "download_url": "https://opengameart.org/sites/default/files/spacekit_2.0.zip",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "bytes": 23472,
+      "sha256": "c78ab6ed17adf2f2ffa860046d92e1ea30fc84a2dd35377382dad04b48064817",
+      "triangles": 360,
+      "embedded_images": [],
+      "extensions_used": [
+        "KHR_materials_unlit"
+      ],
+      "extensions_required": []
+    },
+    {
+      "id": "passeur-de-graines",
+      "name": "Passeur de graines",
+      "reference_year": 2042,
+      "description": "Des jardiniers lui confient des graines rares dans des enveloppes cousues main. Chaque retour au port rapporte les dessins des premières pousses.",
+      "fiction": true,
+      "path": "assets/models/museum/passeur-de-graines.glb",
+      "status": "downloaded",
+      "url": "https://opengameart.org/content/space-kit-remade",
+      "source_model": "craft_cargoA",
+      "download_url": "https://opengameart.org/sites/default/files/spacekit_2.0.zip",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "bytes": 18964,
+      "sha256": "b9676e838c605699e164c4c1779262bf47db1562a1504ceb29764828cbaa80c2",
+      "triangles": 264,
+      "embedded_images": [],
+      "extensions_used": [
+        "KHR_materials_unlit"
+      ],
+      "extensions_required": []
+    },
+    {
+      "id": "corail-portatif",
+      "name": "Corail portatif",
+      "reference_year": 2043,
+      "description": "Cette charpente poreuse accueille les boutures de corail. Quand une colonie tient toute seule, les plongeuses déplacent le cadre vers le récif voisin.",
+      "fiction": true,
+      "path": "assets/models/museum/corail-portatif.glb",
+      "status": "downloaded",
+      "url": "https://opengameart.org/content/space-kit-remade",
+      "source_model": "structure_detailed",
+      "download_url": "https://opengameart.org/sites/default/files/spacekit_2.0.zip",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "bytes": 13944,
+      "sha256": "e0bbdfca04b9e645f0b7feec5a7a5096dc6701b744b42103fe437db06b345a4b",
+      "triangles": 232,
+      "embedded_images": [],
+      "extensions_used": [
+        "KHR_materials_unlit"
+      ],
+      "extensions_required": []
+    },
+    {
+      "id": "phare-des-silences",
+      "name": "Phare des silences",
+      "reference_year": 2044,
+      "description": "Il écoute les bandes radio encore tranquilles et réserve une fréquence aux appels de secours. Au musée, son aiguille tourne dès qu’on approche un vieux talkie.",
+      "fiction": true,
+      "path": "assets/models/museum/phare-des-silences.glb",
+      "status": "downloaded",
+      "url": "https://opengameart.org/content/space-kit-remade",
+      "source_model": "satelliteDish_large",
+      "download_url": "https://opengameart.org/sites/default/files/spacekit_2.0.zip",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "bytes": 13948,
+      "sha256": "8fe696a37081a0a6f1c56ab867f447f33a498ef9f1daabb5aabc62b1ce09277e",
+      "triangles": 186,
+      "embedded_images": [],
+      "extensions_used": [
+        "KHR_materials_unlit"
+      ],
+      "extensions_required": []
+    },
+    {
+      "id": "train-a-l-aube",
+      "name": "Le Train à l’aube",
+      "reference_year": 2045,
+      "description": "Les habitants choisissent ensemble les arrêts de cette ligne. Chaque vendredi, le premier départ fait un détour pour la répétition de la chorale.",
+      "fiction": true,
+      "path": "assets/models/museum/train-a-l-aube.glb",
+      "status": "downloaded",
+      "url": "https://opengameart.org/content/space-kit-remade",
+      "source_model": "monorail_trainFront",
+      "download_url": "https://opengameart.org/sites/default/files/spacekit_2.0.zip",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "bytes": 17128,
+      "sha256": "7291b45dedec952daf0e2188235518757953f82df616f7d6029a2ce5f08102f9",
+      "triangles": 242,
+      "embedded_images": [],
+      "extensions_used": [
+        "KHR_materials_unlit"
+      ],
+      "extensions_required": []
+    },
+    {
+      "id": "capsule-des-demains",
+      "name": "Capsule des demains",
+      "reference_year": 2046,
+      "description": "Les Nuitudiants de 2046 y glissent les plans de leurs inventions. Sous le siège, un dernier billet porte une consigne manuscrite : « À ouvrir en 2026 ».",
+      "fiction": true,
+      "path": "assets/models/museum/capsule-des-demains.glb",
+      "status": "downloaded",
+      "url": "https://opengameart.org/content/space-kit-remade",
+      "source_model": "craft_speederA",
+      "download_url": "https://opengameart.org/sites/default/files/spacekit_2.0.zip",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "bytes": 20496,
+      "sha256": "dc48652fa5c59088a5e3902abce7598199f32e0dcb8c91bac25e17bb8ce15876",
+      "triangles": 280,
+      "embedded_images": [],
+      "extensions_used": [
+        "KHR_materials_unlit"
+      ],
+      "extensions_required": []
+    }
+  ]
+}

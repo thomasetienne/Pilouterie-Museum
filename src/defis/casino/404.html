@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Les jeux sont faits · Pilouterie</title>
+    <style>
+      :root {
+        --tapis: #123d2f;
+        --or: #ffd366;
+        --creme: #fffaf0;
+        --encre: #172d28;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        padding: 16px;
+        background: var(--tapis);
+        color: var(--creme);
+        font: 18px/1.5 system-ui, sans-serif;
+      }
+      main {
+        max-width: 560px;
+        text-align: center;
+        display: grid;
+        gap: 14px;
+        justify-items: center;
+      }
+      img {
+        width: 120px;
+        height: auto;
+        padding: 10px;
+        border-radius: 50%;
+        background: var(--creme);
+        border: 4px solid var(--or);
+      }
+      .code {
+        display: flex;
+        gap: 8px;
+        margin: 0;
+        font-size: 2.4rem;
+        font-weight: 800;
+      }
+      .code span {
+        display: grid;
+        place-items: center;
+        width: 1.6em;
+        height: 1.6em;
+        border-radius: 50%;
+        background: var(--creme);
+        color: var(--encre);
+        border: 5px dashed var(--or);
+      }
+      h1 { margin: 0; font-size: 2rem; color: var(--or); }
+      p { margin: 0; }
+      a {
+        display: inline-block;
+        padding: 10px 18px;
+        border-radius: 10px;
+        background: var(--or);
+        color: var(--encre);
+        font-weight: 700;
+        text-decoration: none;
+      }
+      a:focus-visible { outline: 3px solid var(--creme); outline-offset: 3px; }
+      .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+      .code .sr { display: block; width: 1px; height: 1px; border: 0; }
+      .petit { font-size: 0.9rem; opacity: 0.9; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <img src="/assets/ui/pilouterie/pilouterie-symbole-sombre.svg" alt="Pilou, le robot croupier">
+      <p class="code"><span class="sr">Erreur 404</span><span aria-hidden="true">4</span><span aria-hidden="true">0</span><span aria-hidden="true">4</span></p>
+      <h1>Les jeux sont faits</h1>
+      <p>Rien ne va plus : cette page n'existe pas, ni en 2026, ni en 2046. La bille est tombée hors du cylindre.</p>
+      <p>Bonne nouvelle : au Casino du Temps, on ne perd jamais que ce qu'on n'a pas appris.</p>
+      <a href="/skate">Retourner au skatepark</a>
+      <p class="petit">Jeu responsable : ici, on ne mise que du savoir. Aucun argent réel.</p>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,26 @@
+services:
+  pilouterie:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: pilouterie-skate:local
+    init: true
+    restart: unless-stopped
+    ports:
+      - "${PILOUTERIE_HTTP_PORT:-47683}:47683"
+    environment:
+      PILOUTERIE_HOST: 0.0.0.0
+      PILOUTERIE_PORT: 47683
+      PILOU_PUBLIC_ORIGIN: "${PILOU_PUBLIC_ORIGIN:-http://127.0.0.1:${PILOUTERIE_HTTP_PORT:-47683}}"
+    volumes:
+      - mcp-state:/var/lib/pilouterie
+    read_only: true
+    tmpfs:
+      - /tmp:size=16m
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+
+volumes:
+  mcp-state:

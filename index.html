@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+    <meta name="theme-color" content="#000000">
+    <title>Pilouterie Skate</title>
+    <link rel="preload" as="image" href="/assets/ui/pilouterie/loading-ring.png" fetchpriority="high">
+    <link rel="icon" href="/assets/ui/favicon.ico">
+    <link rel="stylesheet" href="/src/styles/app.css">
+    <script type="module" src="/src/app/main.js"></script>
+    <script type="module" src="/src/app/mcp-bridge.js"></script>
+    <link rel="stylesheet" href="/src/styles/museum.css">
+    <script type="module" src="/src/defis/index.js"></script>
+  </head>
+  <body>
+    <div id="loading-screen" class="ls-root" role="progressbar" aria-label="Chargement" aria-valuemin="0" aria-valuemax="100">
+      <svg class="ls-ring" viewBox="0 0 300 300" aria-hidden="true">
+        <defs>
+          <path id="loading-orbit" d="M90 150a60 60 0 1 1 120 0a60 60 0 1 1-120 0"/>
+        </defs>
+        <text class="ls-ring-title"><textPath href="#loading-orbit" startOffset="25%" text-anchor="middle">PILOUTERIE 2026</textPath></text>
+        <image href="/assets/ui/pilouterie/loading-ring.png" width="300" height="300"/>
+        <text class="ls-ring-percent"><textPath id="loading-percent" href="#loading-orbit" startOffset="75%" text-anchor="middle">0%</textPath></text>
+      </svg>
+    </div>
+    <div id="root" data-multiplayer="false"></div>
+  </body>
+</html>
