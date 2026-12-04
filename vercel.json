@@ -1,0 +1,31 @@
+{
+  "framework": null,
+  "buildCommand": "mkdir -p dist && cp -R index.html src assets dist/ && cp src/defis/casino/404.html dist/404.html",
+  "installCommand": null,
+  "outputDirectory": "dist",
+  "rewrites": [
+    {
+      "source": "/skate",
+      "destination": "/index.html"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self' data: blob:; script-src 'self' 'unsafe-inline' 'unsafe-eval' blob:; style-src 'self' 'unsafe-inline'; connect-src 'self' data: blob:; worker-src 'self' blob:; object-src 'none'; base-uri 'self'"
+        }
+      ]
+    }
+  ]
+}
