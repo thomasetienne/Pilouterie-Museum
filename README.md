@@ -2,6 +2,9 @@
 
 En revenant de 2046, Pilou a renversé sa caisse au-dessus du skatepark. À toi de retrouver les **51 inventions** dispersées entre les rampes, la plage et les boutiques. Les 30 premières racontent l’histoire des inventions de 2006 à 2025. Les 21 suivantes imaginent ce que le musée pourrait exposer de 2026 à 2046.
 
+
+## URL Déployé : https://pilouterie-museum-mu.vercel.app/
+
 ## Lancer le jeu
 
 Avec Docker et le plugin Compose, lance cette commande à la racine du dépôt.
